@@ -1,0 +1,18 @@
+# Datos y salidas: confidenciales, no se publican
+data/
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.pkl
+*.joblib
+
+# Credenciales y entornos
+.env
+.venv/
+venv/
+
+# Archivos temporales
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
