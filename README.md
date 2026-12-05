@@ -32,7 +32,8 @@ optimizador-promociones/
 ├── scripts/
 │   └── promos_limpieza_v3.py
 └── figuras/
-    └── figuras_informe.py
+    ├── figuras_informe.py
+    └── Figura_*.png        (figuras del informe, solo razones e índices)
 ```
 
 | Archivo | Descripción |
@@ -79,17 +80,19 @@ optimizador-promociones/
 
 ## Figuras del informe
 
-`figuras/figuras_informe.py` genera las figuras de resultados a partir de las salidas de los notebooks:
+`figuras/figuras_informe.py` genera las figuras de resultados a partir de las salidas de los notebooks. Las imágenes finales están en `figuras/` con la numeración del informe:
 
-| Figura del informe | Contenido |
+| Archivo | Figura del informe |
 |---|---|
-| Figura 1 | Balance económico de una promoción de 30% OFF (ejemplo ilustrativo, sección 2.2) |
-| Figura 2 | WAPE mensual ex-ante del modelo frente a las referencias simples (6.1) |
-| Figura 3 | Backtest de PedidosYa: plan ejecutado frente a plan óptimo, julio a octubre de 2026 (6.3) |
-| Figura 4 | Venta necesaria para recuperar el aporte frente a la venta observada (6.4) |
-| Figura 5 | Sensibilidad: ganancia frente a volumen (PEYA) y tope de elasticidad (MELI) (6.5) |
+| — | Figura 1: balance económico de una promoción de 30% OFF (ejemplo ilustrativo, 2.2; gráfico hecho en Word) |
+| `Figura_2_Flujo_PedidosYa.png` | Figura 2: flujo metodológico de PedidosYa (5.2) |
+| `Figura_3_Flujo_MercadoLibre.png` | Figura 3: flujo metodológico de Mercado Libre (5.3) |
+| `Figura_4_WAPE_ex_ante.png` | Figura 4: WAPE mensual ex-ante frente a las referencias simples (6.1) |
+| `Figura_5_Backtest_PedidosYa.png` | Figura 5: backtest de PedidosYa, plan ejecutado frente a óptimo (6.3) |
+| `Figura_6_Venta_necesaria_vs_observada.png` | Figura 6: venta necesaria para recuperar el aporte frente a la observada (6.4) |
+| `Figura_7_Sensibilidad.png` | Figura 7: sensibilidad, ganancia frente a volumen (PEYA) y tope de elasticidad (MELI) (6.5) |
 
-Los diagramas de flujo metodológico de las secciones 5.2 y 5.3 no se generan con código.
+Los diagramas de flujo (figuras 2 y 3) no se generan con código.
 
 ## Datos (no incluidos por confidencialidad)
 
